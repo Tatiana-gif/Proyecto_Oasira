@@ -1,4 +1,4 @@
-# Bakend - Oasira
+# Backend - Oasira
 
 Desarrollo del servidor y la lógica de negocio de Oasira.
 
